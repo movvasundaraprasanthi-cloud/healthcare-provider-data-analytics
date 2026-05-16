@@ -1,0 +1,435 @@
+provider_id,npi,tin,provider_name,organization_name,specialty,state,network_status,effective_date,termination_date,last_roster_update,phone,address_line_1,city,zip_code
+PRV100000,1089250953,891124650,Provider Group 001,NorthStar Health,Endocrinology,TX,Terminated,2024-06-10,2025-10-10,2026-03-04,555-464-2880,1851 Market Center Dr,Little Rock,74633
+PRV100001,1773956047,804204547,Provider Group 002,CareFirst Group,Radiology,LA,In Network,2023-12-12,,2026-01-27,555-297-2782,2141 Market Center Dr,Austin,71923
+PRV100002,1654571517,757289245,Provider Group 003,Summit Clinic,Radiology,TX,Pending Credentialing,2023-10-26,,2026-01-27,555-306-6162,7766 Market Center Dr,Tulsa,71332
+PRV100003,1438878439,892056888,Provider Group 004,CareFirst Group,Endocrinology,TX,In Network,2023-02-26,,2026-01-04,555-535-5481,1947 Market Center Dr,Dallas,73771
+PRV100004,1433015235,884961684,Provider Group 005,Unity Network,Radiology,NM,In Network,2023-12-19,,2026-04-09,555-864-6223,7730 Market Center Dr,Houston,80814
+PRV100005,1858597918,799832954,Provider Group 006,NorthStar Health,Behavioral Health,OK,Out of Network,2024-09-18,,2026-01-11,555-323-4390,5020 Market Center Dr,Austin,71532
+PRV100006,1085945638,704971898,Provider Group 007,Summit Clinic,Behavioral Health,TX,In Network,2024-05-03,,2026-03-20,555-449-8440,9900 Market Center Dr,Little Rock,86044
+PRV100007,1697368028,819387221,Provider Group 008,NorthStar Health,Dermatology,AR,Out of Network,2024-11-27,,2026-01-25,555-445-2247,426 Market Center Dr,Santa Fe,82082
+PRV100008,1201469535,811039607,Provider Group 009,Lakeside Medical,Primary Care,NM,In Network,2023-04-09,,2026-02-04,555-788-4855,9464 Market Center Dr,Austin,75945
+PRV100009,1094177347,729641686,Provider Group 010,Summit Clinic,Radiology,TX,In Network,2023-01-09,,2026-01-28,555-276-7207,2330 Market Center Dr,Baton Rouge,89730
+PRV100010,1526478978,826795021,Provider Group 011,Unity Network,Radiology,OK,Pending Credentialing,2024-03-03,,2026-03-27,555-368-8813,447 Market Center Dr,Little Rock,83170
+PRV100011,,868158713,Provider Group 012,CareFirst Group,Radiology,OK,In Network,2023-05-20,,2026-01-03,555-865-4325,7266 Market Center Dr,Santa Fe,83439
+PRV100012,1735752369,721179480,Provider Group 013,NorthStar Health,Dermatology,OK,In Network,2024-04-08,,2026-02-05,555-643-6109,5371 Market Center Dr,Santa Fe,73478
+PRV100013,1717477276,844664526,Provider Group 014,CareFirst Group,Emergency Medicine,TX,In Network,2024-12-06,,2026-01-29,555-722-1622,8389 Market Center Dr,Dallas,84214
+PRV100014,1786064304,728067919,Provider Group 015,NorthStar Health,Endocrinology,TX,In Network,2023-09-20,,2026-01-28,555-459-2532,1172 Market Center Dr,Baton Rouge,81183
+PRV100015,1513226572,849765253,Provider Group 016,Unity Network,Dermatology,AR,Terminated,2024-03-04,2024-07-08,2026-01-20,555-757-1622,899 Market Center Dr,Little Rock,89690
+PRV100016,1128113632,783822863,Provider Group 017,Summit Clinic,Behavioral Health,AR,In Network,2024-06-15,,2026-04-05,555-613-7550,5715 Market Center Dr,Dallas,79559
+PRV100017,1839748228,701302206,Provider Group 018,NorthStar Health,Primary Care,NM,In Network,2023-04-28,,2026-02-08,555-957-3592,8831 Market Center Dr,Austin,83559
+PRV100018,1450385937,893246381,Provider Group 019,NorthStar Health,Emergency Medicine,AR,Out of Network,2024-11-30,,2026-02-12,555-206-7512,4116 Market Center Dr,Santa Fe,76822
+PRV100019,1500351914,733194075,Provider Group 020,NorthStar Health,Endocrinology,LA,In Network,2023-06-08,,2026-02-09,555-201-1597,7994 Market Center Dr,Tulsa,70803
+PRV100020,1370798023,000000000,Provider Group 021,Unity Network,Radiology,LA,Out of Network,2024-09-22,,2026-04-12,555-991-8762,9070 Market Center Dr,Houston,72558
+PRV100021,1182549636,736293645,Provider Group 022,CareFirst Group,Emergency Medicine,LA,In Network,2024-05-29,,2026-02-04,555-765-8518,8709 Market Center Dr,Houston,87339
+PRV100022,1926764987,886604643,Provider Group 023,Summit Clinic,Emergency Medicine,OK,In Network,2023-04-20,,2026-02-04,555-260-1800,5135 Market Center Dr,Baton Rouge,84761
+PRV100023,1781567454,847665107,Provider Group 024,CareFirst Group,Emergency Medicine,TX,Out of Network,2024-07-19,,2026-02-03,555-440-1213,7013 Market Center Dr,Austin,77293
+PRV100024,1643865119,860872182,Provider Group 025,CareFirst Group,Dermatology,TX,In Network,2023-06-03,,2026-02-03,555-909-1506,5303 Market Center Dr,Austin,83955
+PRV100025,1402414363,786415978,Provider Group 026,NorthStar Health,Primary Care,LA,In Network,2024-04-12,,2026-01-09,555-634-8681,6773 Market Center Dr,Little Rock,70087
+PRV100026,1822761612,793476319,Provider Group 027,Unity Network,Primary Care,TX,In Network,2025-01-18,,2026-03-04,555-787-3112,5713 Market Center Dr,Santa Fe,70743
+PRV100027,1545429118,826860233,Provider Group 028,Lakeside Medical,Cardiology,TX,Out of Network,2025-01-13,,2026-01-02,555-575-5933,5297 Market Center Dr,Austin,80144
+PRV100028,1443414198,856952689,Provider Group 029,CareFirst Group,Behavioral Health,OK,Pending Credentialing,2024-11-10,,2026-01-23,555-813-4835,4423 Market Center Dr,Austin,82498
+PRV100029,1450459552,869395908,Provider Group 030,Summit Clinic,Radiology,TX,In Network,2024-01-21,,2026-01-21,555-427-8158,6561 Market Center Dr,Tulsa,88739
+PRV100030,1227238721,703567356,Provider Group 031,CareFirst Group,Behavioral Health,TX,In Network,2024-03-12,,2026-01-30,555-908-5399,7535 Market Center Dr,Austin,85192
+PRV100031,1554584786,832712273,Provider Group 032,Unity Network,Primary Care,NM,Terminated,2023-08-23,2025-01-19,2026-03-20,555-222-5505,9198 Market Center Dr,Little Rock,75146
+PRV100032,1887889842,721828799,Provider Group 033,NorthStar Health,Cardiology,NM,In Network,2024-12-19,,2026-03-03,555-910-9900,6170 Market Center Dr,Austin,86301
+PRV100033,1063817255,757586351,Provider Group 034,CareFirst Group,Endocrinology,TX,In Network,2024-01-08,,2026-04-14,555-520-2351,1095 Market Center Dr,Dallas,79829
+PRV100034,1858291293,865885722,Provider Group 035,Lakeside Medical,Endocrinology,TX,In Network,2024-08-24,,2026-02-05,555-657-8475,5915 Market Center Dr,Austin,86519
+PRV100035,1827631170,750102634,Provider Group 036,CareFirst Group,Behavioral Health,TX,In Network,2023-10-08,,2026-04-07,555-955-1465,3225 Market Center Dr,Santa Fe,73475
+PRV100036,1631664398,859363416,Provider Group 037,NorthStar Health,Emergency Medicine,NM,Pending Credentialing,2024-07-31,,2026-01-04,555-432-5298,365 Market Center Dr,Santa Fe,70524
+PRV100037,1165229079,792601559,Provider Group 038,NorthStar Health,Radiology,NM,Out of Network,2023-06-25,,2026-02-21,555-278-8976,817 Market Center Dr,Tulsa,71153
+PRV100038,1758087739,746528148,Provider Group 039,Lakeside Medical,Endocrinology,TX,In Network,2024-07-26,,2026-03-24,555-289-6986,5953 Market Center Dr,Houston,89816
+PRV100039,1700522965,766848838,Provider Group 040,Lakeside Medical,Endocrinology,LA,In Network,2023-02-05,,2026-02-24,555-933-7166,9452 Market Center Dr,Baton Rouge,71610
+PRV100040,1354525967,806153917,Provider Group 041,Lakeside Medical,Radiology,TX,In Network,2023-03-23,,2026-04-07,555-809-3369,5104 Market Center Dr,Austin,88786
+PRV100041,1067920001,853029433,Provider Group 042,CareFirst Group,Behavioral Health,TX,In Network,2023-10-02,,2026-02-02,555-861-4766,4507 Market Center Dr,Little Rock,84539
+PRV100042,1970698023,000000000,Provider Group 043,CareFirst Group,Radiology,AR,In Network,2024-01-11,,2026-01-03,555-248-4298,977 Market Center Dr,Little Rock,72920
+PRV100043,1445687486,886644767,Provider Group 044,Lakeside Medical,Orthopedics,TX,In Network,2024-07-08,,2026-03-22,555-479-5692,6785 Market Center Dr,Little Rock,87280
+PRV100044,1893121120,873547789,Provider Group 045,Lakeside Medical,Orthopedics,TX,In Network,2023-10-08,,2026-01-07,555-411-5159,649 Market Center Dr,Austin,72884
+PRV100045,1677919010,850670705,Provider Group 046,NorthStar Health,Dermatology,TX,In Network,2023-01-15,,2026-03-21,555-541-3941,8426 Market Center Dr,Baton Rouge,72865
+PRV100046,1778383496,820621430,Provider Group 047,CareFirst Group,Dermatology,OK,In Network,2023-09-11,,2026-03-18,555-756-3749,8181 Market Center Dr,Little Rock,81509
+PRV100047,1759899440,757971162,Provider Group 048,Lakeside Medical,Dermatology,AR,In Network,2023-12-09,,2026-03-29,555-811-3257,9909 Market Center Dr,Santa Fe,75766
+PRV100048,1194638707,782514313,Provider Group 049,NorthStar Health,Behavioral Health,AR,In Network,2024-02-29,,2026-02-19,555-891-4285,2914 Market Center Dr,Austin,75816
+PRV100049,1363906030,723778857,Provider Group 050,Lakeside Medical,Behavioral Health,TX,In Network,2024-05-17,,2026-04-04,555-232-2349,1701 Market Center Dr,Little Rock,73900
+PRV100050,1466721003,774836808,Provider Group 051,CareFirst Group,Primary Care,TX,Out of Network,2023-07-13,,2026-01-17,555-844-8848,3065 Market Center Dr,Baton Rouge,82152
+PRV100051,1497791541,885294447,Provider Group 052,NorthStar Health,Dermatology,NM,Out of Network,2024-04-21,,2026-02-14,555-369-6418,8014 Market Center Dr,Austin,70537
+PRV100052,1043803765,785176416,Provider Group 053,CareFirst Group,Dermatology,TX,Out of Network,2024-05-07,,2026-01-12,555-658-2203,2266 Market Center Dr,Baton Rouge,74901
+PRV100053,1546569503,722745764,Provider Group 054,CareFirst Group,Endocrinology,NM,In Network,2024-08-28,,2026-03-21,555-561-7244,8884 Market Center Dr,Dallas,81068
+PRV100054,1154289491,830386204,Provider Group 055,Summit Clinic,Dermatology,LA,Out of Network,2024-02-12,,2026-03-15,555-972-8628,1626 Market Center Dr,Baton Rouge,79730
+PRV100055,1743375906,873498125,Provider Group 056,CareFirst Group,Behavioral Health,TX,In Network,2024-09-24,,2026-03-25,555-278-3137,583 Market Center Dr,Little Rock,83997
+PRV100056,,754815290,Provider Group 057,CareFirst Group,Primary Care,NM,In Network,2023-06-22,,2026-03-21,555-548-2355,2271 Market Center Dr,Austin,74324
+PRV100057,1922527838,790779375,Provider Group 058,Lakeside Medical,Cardiology,TX,In Network,2024-07-09,,2026-02-01,555-655-1077,7564 Market Center Dr,Dallas,82956
+PRV100058,,806203302,Provider Group 059,Summit Clinic,Orthopedics,TX,In Network,2023-02-05,,2026-01-07,555-290-1425,6061 Market Center Dr,Baton Rouge,85198
+PRV100059,1366642656,749567912,Provider Group 060,CareFirst Group,Behavioral Health,OK,In Network,2023-03-22,,2026-04-07,555-436-7859,3611 Market Center Dr,Austin,77760
+PRV100060,1967509731,753738396,Provider Group 061,Lakeside Medical,Orthopedics,OK,In Network,2024-11-05,,2026-02-20,555-341-9883,6594 Market Center Dr,Tulsa,75135
+PRV100061,1410850353,747332472,Provider Group 062,CareFirst Group,Behavioral Health,LA,Out of Network,2024-01-06,,2026-01-09,555-415-1403,6520 Market Center Dr,Dallas,81099
+PRV100062,1325825357,898916258,Provider Group 063,Lakeside Medical,Emergency Medicine,LA,In Network,2024-04-29,,2026-04-07,555-468-7731,5591 Market Center Dr,Santa Fe,81576
+PRV100063,1905535764,849202855,Provider Group 064,CareFirst Group,Cardiology,AR,In Network,2024-04-15,,2026-04-14,555-285-1646,5188 Market Center Dr,Tulsa,71881
+PRV100064,1370459705,868171273,Provider Group 065,Summit Clinic,Orthopedics,AR,In Network,2024-06-25,,2026-02-15,555-878-6328,1104 Market Center Dr,Santa Fe,81301
+PRV100065,1076343185,863313751,Provider Group 066,Unity Network,Cardiology,OK,In Network,2023-07-11,,2026-03-21,555-474-7803,2671 Market Center Dr,Austin,73085
+PRV100066,1469555810,891828690,Provider Group 067,Unity Network,Orthopedics,TX,In Network,2023-05-20,,2026-01-03,555-874-4232,5323 Market Center Dr,Austin,81375
+PRV100067,1795679974,721055615,Provider Group 068,CareFirst Group,Radiology,LA,In Network,2023-02-03,,2026-01-09,555-648-1098,1438 Market Center Dr,Little Rock,88634
+PRV100068,1189471358,876326486,Provider Group 069,CareFirst Group,Primary Care,AR,In Network,2024-11-05,,2026-01-29,555-444-6356,4810 Market Center Dr,Little Rock,80740
+PRV100069,1462940570,713311771,Provider Group 070,Summit Clinic,Orthopedics,TX,Out of Network,2023-06-24,,2026-03-09,555-357-9920,1257 Market Center Dr,Baton Rouge,85229
+PRV100070,1129921505,795084202,Provider Group 071,Lakeside Medical,Primary Care,TX,Pending Credentialing,2024-03-24,,2026-01-14,555-975-3318,7892 Market Center Dr,Santa Fe,76193
+PRV100071,1686478210,818886732,Provider Group 072,Summit Clinic,Endocrinology,TX,In Network,2023-12-21,,2026-01-03,555-516-2705,1122 Market Center Dr,Baton Rouge,88453
+PRV100072,1475704925,771572216,Provider Group 073,CareFirst Group,Radiology,TX,In Network,2023-05-07,,2026-03-11,555-602-2115,1016 Market Center Dr,Dallas,86254
+PRV100073,1226909348,729234648,Provider Group 074,NorthStar Health,Cardiology,LA,Pending Credentialing,2023-11-19,,2026-03-21,555-512-5996,6413 Market Center Dr,Houston,88332
+PRV100074,1564499893,738460265,Provider Group 075,NorthStar Health,Cardiology,TX,Terminated,2023-03-06,2025-01-03,2026-03-18,555-688-6367,2283 Market Center Dr,Santa Fe,84831
+PRV100075,1669813993,864932837,Provider Group 076,Summit Clinic,Primary Care,NM,In Network,2023-05-18,,2026-03-24,555-376-8129,3578 Market Center Dr,Tulsa,82987
+PRV100076,1940306094,763744780,Provider Group 077,NorthStar Health,Behavioral Health,NM,Pending Credentialing,2023-04-19,,2026-03-25,555-752-7776,3210 Market Center Dr,Santa Fe,80499
+PRV100077,1437151918,762066934,Provider Group 078,Lakeside Medical,Emergency Medicine,NM,Pending Credentialing,2024-10-05,,2026-03-04,555-573-9031,2244 Market Center Dr,Tulsa,88563
+PRV100078,1160688161,884672373,Provider Group 079,Lakeside Medical,Dermatology,TX,Out of Network,2024-03-18,,2026-02-23,555-511-8251,7640 Market Center Dr,Dallas,86963
+PRV100079,1832678195,728774386,Provider Group 080,NorthStar Health,Endocrinology,TX,In Network,2024-12-23,,2026-03-30,555-362-3225,6948 Market Center Dr,Tulsa,78333
+PRV100080,1629764300,883053382,Provider Group 081,Lakeside Medical,Orthopedics,LA,In Network,2023-12-07,,2026-02-05,555-620-6002,2463 Market Center Dr,Baton Rouge,71712
+PRV100081,1700265101,884194093,Provider Group 082,Summit Clinic,Orthopedics,NM,In Network,2023-06-07,,2026-01-10,555-796-3676,6899 Market Center Dr,Little Rock,70072
+PRV100082,1097226634,819711927,Provider Group 083,NorthStar Health,Behavioral Health,OK,In Network,2024-04-19,,2026-03-19,555-897-3967,7162 Market Center Dr,Dallas,74669
+PRV100083,1767843913,733106344,Provider Group 084,Summit Clinic,Cardiology,NM,In Network,2024-12-26,,2026-01-28,555-626-9386,5437 Market Center Dr,Austin,71251
+PRV100084,1832259800,731172172,Provider Group 085,Unity Network,Endocrinology,TX,In Network,2024-02-20,,2026-04-12,555-630-7136,5825 Market Center Dr,Baton Rouge,74229
+PRV100085,1435216667,756944016,Provider Group 086,Lakeside Medical,Cardiology,NM,In Network,2023-01-14,,2026-02-12,555-925-9770,9355 Market Center Dr,Santa Fe,72189
+PRV100086,1804764356,815483129,Provider Group 087,NorthStar Health,Behavioral Health,TX,In Network,2023-08-25,,2026-03-30,555-599-4751,4592 Market Center Dr,Baton Rouge,89620
+PRV100087,1387478378,730722678,Provider Group 088,CareFirst Group,Dermatology,TX,Pending Credentialing,2024-12-22,,2026-01-04,555-357-5836,3915 Market Center Dr,Dallas,71906
+PRV100088,1898087624,791131585,Provider Group 089,NorthStar Health,Primary Care,OK,In Network,2024-02-09,,2026-03-10,555-933-5383,5435 Market Center Dr,Little Rock,82537
+PRV100089,1288328103,723098012,Provider Group 090,Lakeside Medical,Behavioral Health,TX,In Network,2025-01-12,,2026-02-16,555-478-1965,8374 Market Center Dr,Baton Rouge,77033
+PRV100090,1682495503,808056823,Provider Group 091,Unity Network,Behavioral Health,TX,Out of Network,2024-02-02,,2026-02-17,555-511-3130,7124 Market Center Dr,Little Rock,73484
+PRV100091,1636761825,704229603,Provider Group 092,Unity Network,Orthopedics,TX,Pending Credentialing,2023-01-10,,2026-01-27,555-980-5748,843 Market Center Dr,Little Rock,84024
+PRV100092,1139752483,841807234,Provider Group 093,Summit Clinic,Cardiology,TX,Terminated,2024-11-11,2026-01-20,2026-04-11,555-309-1606,4646 Market Center Dr,Tulsa,89410
+PRV100093,1832736745,711079081,Provider Group 094,Lakeside Medical,Primary Care,LA,Pending Credentialing,2024-08-18,,2026-02-10,555-879-9382,7423 Market Center Dr,Austin,85812
+PRV100094,1199908202,738964367,Provider Group 095,Summit Clinic,Primary Care,TX,Pending Credentialing,2024-07-11,,2026-03-30,555-809-2114,2316 Market Center Dr,Austin,89503
+PRV100095,1804899112,866198817,Provider Group 096,Summit Clinic,Behavioral Health,LA,In Network,2025-01-26,,2026-02-13,555-278-2781,9884 Market Center Dr,Baton Rouge,81803
+PRV100096,1007362269,710676386,Provider Group 097,Lakeside Medical,Primary Care,NM,In Network,2023-06-03,,2026-01-05,555-800-7887,8099 Market Center Dr,Dallas,83470
+PRV100097,1796842585,785851931,Provider Group 098,CareFirst Group,Endocrinology,TX,In Network,2024-12-07,,2026-04-02,555-869-1872,8480 Market Center Dr,Dallas,72928
+PRV100098,1786924376,818228762,Provider Group 099,NorthStar Health,Cardiology,TX,In Network,2023-07-01,,2026-01-19,555-322-9101,908 Market Center Dr,Houston,87047
+PRV100099,,803199109,Provider Group 100,NorthStar Health,Radiology,NM,Pending Credentialing,2025-01-27,,2026-01-28,555-942-7530,5838 Market Center Dr,Baton Rouge,84957
+PRV100100,1664850855,836142904,Provider Group 101,CareFirst Group,Radiology,NM,In Network,2023-05-30,,2026-03-31,555-284-1617,5324 Market Center Dr,Little Rock,75080
+PRV100101,1471567143,860620262,Provider Group 102,NorthStar Health,Behavioral Health,OK,In Network,2024-03-05,,2026-04-03,555-244-7225,6304 Market Center Dr,Little Rock,77095
+PRV100102,1705165377,778726090,Provider Group 103,NorthStar Health,Endocrinology,NM,In Network,2024-09-07,,2026-04-06,555-875-6684,8516 Market Center Dr,Tulsa,82217
+PRV100103,,865643572,Provider Group 104,Summit Clinic,Primary Care,TX,In Network,2023-03-02,,2026-02-13,555-409-7815,3597 Market Center Dr,Dallas,70259
+PRV100104,1780729030,000000000,Provider Group 105,Unity Network,Cardiology,TX,In Network,2023-02-22,,2026-03-20,555-247-8452,5385 Market Center Dr,Houston,86357
+PRV100105,1555646960,896884541,Provider Group 106,CareFirst Group,Orthopedics,LA,In Network,2024-10-24,,2026-02-03,555-912-7464,6826 Market Center Dr,Dallas,75611
+PRV100106,1458915774,800905246,Provider Group 107,Summit Clinic,Cardiology,TX,Pending Credentialing,2023-02-17,,2026-03-18,555-902-6275,7555 Market Center Dr,Baton Rouge,71499
+PRV100107,1505606250,847202667,Provider Group 108,Unity Network,Orthopedics,LA,In Network,2024-04-23,,2026-02-21,555-574-3901,7726 Market Center Dr,Baton Rouge,76611
+PRV100108,1568741195,875000987,Provider Group 109,NorthStar Health,Orthopedics,OK,Pending Credentialing,2025-01-01,,2026-01-05,555-936-7274,3435 Market Center Dr,Austin,86714
+PRV100109,,858530248,Provider Group 110,Lakeside Medical,Emergency Medicine,LA,In Network,2024-04-24,,2026-02-12,555-352-9611,9981 Market Center Dr,Houston,75484
+PRV100110,1139796997,870226324,Provider Group 111,Lakeside Medical,Orthopedics,TX,In Network,2024-01-11,,2026-02-18,555-247-6287,195 Market Center Dr,Houston,80783
+PRV100111,1245481166,807302714,Provider Group 112,NorthStar Health,Endocrinology,TX,In Network,2023-11-22,,2026-01-27,555-352-6978,4974 Market Center Dr,Santa Fe,86236
+PRV100112,1114530073,708695012,Provider Group 113,Summit Clinic,Emergency Medicine,TX,Out of Network,2024-05-12,,2026-02-08,555-529-4933,6126 Market Center Dr,Tulsa,70674
+PRV100113,1439613574,798616706,Provider Group 114,Lakeside Medical,Endocrinology,TX,In Network,2024-03-22,,2026-02-21,555-736-7804,706 Market Center Dr,Baton Rouge,85197
+PRV100114,1654428859,736299681,Provider Group 115,CareFirst Group,Primary Care,LA,Pending Credentialing,2024-01-27,,2026-01-05,555-503-9978,4566 Market Center Dr,Tulsa,75773
+PRV100115,1471096205,877823315,Provider Group 116,NorthStar Health,Endocrinology,TX,In Network,2023-04-30,,2026-01-15,555-598-2443,5998 Market Center Dr,Little Rock,83910
+PRV100116,1855080006,747348973,Provider Group 117,NorthStar Health,Dermatology,TX,In Network,2024-05-31,,2026-03-21,555-205-2821,6114 Market Center Dr,Tulsa,73761
+PRV100117,1565236105,745613965,Provider Group 118,Unity Network,Endocrinology,TX,Out of Network,2024-07-31,,2026-02-05,555-752-5854,1278 Market Center Dr,Austin,72779
+PRV100118,1079197403,749877514,Provider Group 119,NorthStar Health,Orthopedics,TX,In Network,2024-07-06,,2026-03-04,555-469-5331,2847 Market Center Dr,Santa Fe,85765
+PRV100119,1764998856,828513251,Provider Group 120,NorthStar Health,Endocrinology,NM,In Network,2023-02-28,,2026-02-28,555-869-6143,2522 Market Center Dr,Little Rock,86155
+PRV100120,1574600623,814246529,Provider Group 121,Lakeside Medical,Dermatology,TX,Terminated,2024-07-02,2025-07-29,2026-02-26,555-246-1441,6434 Market Center Dr,Baton Rouge,89625
+PRV100121,1634718319,889768173,Provider Group 122,CareFirst Group,Primary Care,AR,In Network,2024-07-23,,2026-02-12,555-585-4638,3354 Market Center Dr,Santa Fe,83542
+PRV100122,1565373324,783252484,Provider Group 123,CareFirst Group,Behavioral Health,TX,In Network,2023-05-24,,2026-02-19,555-879-6246,5756 Market Center Dr,Austin,79317
+PRV100123,1553579399,756455632,Provider Group 124,CareFirst Group,Cardiology,LA,In Network,2024-10-24,,2026-03-27,555-804-6266,7336 Market Center Dr,Dallas,73896
+PRV100124,1090566425,709850823,Provider Group 125,NorthStar Health,Endocrinology,TX,In Network,2024-02-13,,2026-04-11,555-475-6915,7992 Market Center Dr,Little Rock,75904
+PRV100125,1559207160,701415181,Provider Group 126,NorthStar Health,Orthopedics,TX,Out of Network,2024-01-04,,2026-01-26,555-696-7481,1919 Market Center Dr,Houston,82961
+PRV100126,1794912615,774722827,Provider Group 127,Summit Clinic,Cardiology,NM,Out of Network,2024-07-17,,2026-03-11,555-351-6773,9044 Market Center Dr,Tulsa,76921
+PRV100127,1303950097,804750589,Provider Group 128,CareFirst Group,Dermatology,AR,In Network,2024-02-02,,2026-04-11,555-428-8111,1740 Market Center Dr,Austin,79669
+PRV100128,1602838243,878709522,Provider Group 129,CareFirst Group,Behavioral Health,NM,Pending Credentialing,2024-02-29,,2025-12-31,555-838-6622,316 Market Center Dr,Houston,73361
+PRV100129,1030817834,720334380,Provider Group 130,Summit Clinic,Primary Care,TX,In Network,2023-09-01,,2026-03-23,555-956-5837,545 Market Center Dr,Houston,78786
+PRV100130,1347499201,718664200,Provider Group 131,Summit Clinic,Emergency Medicine,TX,In Network,2024-12-24,,2026-02-21,555-220-6455,2090 Market Center Dr,Houston,74759
+PRV100131,1436717388,866691709,Provider Group 132,NorthStar Health,Emergency Medicine,LA,In Network,2025-01-26,,2026-04-11,555-821-1910,8744 Market Center Dr,Baton Rouge,72242
+PRV100132,1982738392,721348405,Provider Group 133,Lakeside Medical,Radiology,TX,Terminated,2023-04-12,2024-02-04,2026-03-01,555-283-3458,2157 Market Center Dr,Little Rock,72638
+PRV100133,1214584672,710392373,Provider Group 134,CareFirst Group,Dermatology,LA,In Network,2024-07-25,,2026-03-29,555-874-5746,6965 Market Center Dr,Tulsa,80365
+PRV100134,1276548330,780818537,Provider Group 135,Lakeside Medical,Behavioral Health,OK,In Network,2023-01-19,,2026-01-17,555-980-8856,4242 Market Center Dr,Dallas,77328
+PRV100135,1408528643,884968372,Provider Group 136,Summit Clinic,Dermatology,OK,In Network,2023-10-15,,2026-01-14,555-643-7110,495 Market Center Dr,Tulsa,71998
+PRV100136,1992665617,837876674,Provider Group 137,CareFirst Group,Dermatology,NM,Out of Network,2025-01-26,,2026-04-07,555-464-1813,4496 Market Center Dr,Austin,80285
+PRV100137,1853403072,719822628,Provider Group 138,Summit Clinic,Cardiology,LA,In Network,2023-05-17,,2026-02-24,555-518-6329,380 Market Center Dr,Houston,73284
+PRV100138,1034692964,867426207,Provider Group 139,Unity Network,Primary Care,TX,In Network,2023-10-22,,2026-02-27,555-345-2995,4813 Market Center Dr,Houston,70308
+PRV100139,1233939485,868714989,Provider Group 140,CareFirst Group,Orthopedics,TX,Out of Network,2023-06-21,,2026-01-17,555-211-7605,5630 Market Center Dr,Dallas,72650
+PRV100140,1058302741,860139306,Provider Group 141,Unity Network,Behavioral Health,OK,In Network,2024-07-22,,2026-01-23,555-918-8446,5260 Market Center Dr,Houston,78970
+PRV100141,1855670852,880530627,Provider Group 142,CareFirst Group,Cardiology,OK,In Network,2023-12-28,,2026-03-26,555-503-6340,2896 Market Center Dr,Austin,89081
+PRV100142,1281383891,747975604,Provider Group 143,Unity Network,Primary Care,TX,In Network,2024-04-07,,2026-01-31,555-967-6321,7688 Market Center Dr,Baton Rouge,74833
+PRV100143,1917652130,895914135,Provider Group 144,Lakeside Medical,Emergency Medicine,TX,In Network,2025-01-05,,2026-03-02,555-436-4046,6006 Market Center Dr,Santa Fe,75697
+PRV100144,1293593757,764139261,Provider Group 145,CareFirst Group,Orthopedics,LA,In Network,2024-02-11,,2026-02-02,555-780-5015,2622 Market Center Dr,Dallas,74852
+PRV100145,1434316805,860405175,Provider Group 146,CareFirst Group,Dermatology,NM,Pending Credentialing,2024-07-26,,2026-01-27,555-869-8776,4402 Market Center Dr,Little Rock,77103
+PRV100146,1661916513,815872910,Provider Group 147,NorthStar Health,Dermatology,OK,In Network,2023-03-18,,2026-01-17,555-228-7509,1174 Market Center Dr,Little Rock,84345
+PRV100147,1126280735,855895507,Provider Group 148,Lakeside Medical,Radiology,TX,In Network,2023-06-17,,2026-04-07,555-495-5677,9239 Market Center Dr,Houston,76441
+PRV100148,1557032151,825563883,Provider Group 149,Unity Network,Radiology,TX,Terminated,2025-01-08,2026-12-01,2026-04-08,555-411-4313,7554 Market Center Dr,Tulsa,83150
+PRV100149,1505015494,828496654,Provider Group 150,CareFirst Group,Orthopedics,OK,In Network,2024-11-01,,2026-01-12,555-463-1453,2949 Market Center Dr,Baton Rouge,87964
+PRV100150,1783898208,823256817,Provider Group 151,NorthStar Health,Emergency Medicine,TX,In Network,2024-05-27,,2026-02-06,555-825-2286,6781 Market Center Dr,Houston,88922
+PRV100151,1996106905,855799270,Provider Group 152,Lakeside Medical,Orthopedics,OK,Pending Credentialing,2023-10-22,,2026-02-28,555-500-2737,6822 Market Center Dr,Dallas,81258
+PRV100152,1664313539,847808591,Provider Group 153,NorthStar Health,Emergency Medicine,LA,In Network,2023-06-05,,2026-02-09,555-328-4360,6135 Market Center Dr,Houston,84264
+PRV100153,1409186441,000000000,Provider Group 154,NorthStar Health,Behavioral Health,TX,Out of Network,2024-10-26,,2026-03-16,555-934-9496,635 Market Center Dr,Austin,88382
+PRV100154,1406386860,865210975,Provider Group 155,Unity Network,Primary Care,TX,Out of Network,2024-09-04,,2026-01-27,555-504-5545,8796 Market Center Dr,Houston,85733
+PRV100155,1417958745,807213606,Provider Group 156,Lakeside Medical,Emergency Medicine,TX,In Network,2023-07-08,,2026-01-06,555-987-3113,9562 Market Center Dr,Austin,75998
+PRV100156,1814020383,764616684,Provider Group 157,Lakeside Medical,Primary Care,NM,In Network,2024-04-05,,2026-02-04,555-954-1951,9743 Market Center Dr,Austin,72640
+PRV100157,1321215732,802844573,Provider Group 158,CareFirst Group,Emergency Medicine,LA,In Network,2024-04-27,,2026-03-03,555-380-4044,9808 Market Center Dr,Santa Fe,72296
+PRV100158,1166972919,893396693,Provider Group 159,NorthStar Health,Primary Care,TX,In Network,2024-01-08,,2026-01-18,555-229-8340,9294 Market Center Dr,Dallas,87640
+PRV100159,1334291442,871514427,Provider Group 160,Lakeside Medical,Cardiology,NM,In Network,2024-12-23,,2026-03-26,555-883-4449,7416 Market Center Dr,Little Rock,81123
+PRV100160,1106142582,866739701,Provider Group 161,Summit Clinic,Dermatology,TX,In Network,2023-04-07,,2026-01-01,555-868-7951,663 Market Center Dr,Baton Rouge,75926
+PRV100161,1090047860,792559872,Provider Group 162,CareFirst Group,Endocrinology,TX,Out of Network,2023-07-21,,2026-01-07,555-840-8223,4705 Market Center Dr,Little Rock,76910
+PRV100162,1771552412,856827567,Provider Group 163,Unity Network,Behavioral Health,AR,Pending Credentialing,2023-03-16,,2026-02-22,555-658-1997,2526 Market Center Dr,Santa Fe,75633
+PRV100163,,777017898,Provider Group 164,CareFirst Group,Primary Care,TX,Out of Network,2024-06-24,,2026-02-22,555-937-6477,2277 Market Center Dr,Dallas,86037
+PRV100164,1696770791,837233095,Provider Group 165,CareFirst Group,Cardiology,TX,In Network,2024-05-17,,2026-01-30,555-920-9630,8322 Market Center Dr,Houston,82247
+PRV100165,1461877229,827912653,Provider Group 166,Summit Clinic,Endocrinology,OK,In Network,2025-02-09,,2026-01-27,555-349-4618,8143 Market Center Dr,Austin,87587
+PRV100166,1717058511,749959740,Provider Group 167,Unity Network,Radiology,TX,In Network,2024-02-28,,2026-01-07,555-353-1458,5267 Market Center Dr,Little Rock,76035
+PRV100167,1161271778,753292663,Provider Group 168,Summit Clinic,Primary Care,LA,In Network,2023-04-28,,2026-03-10,555-972-9308,7389 Market Center Dr,Little Rock,79450
+PRV100168,1900621680,712226628,Provider Group 169,Unity Network,Behavioral Health,TX,Pending Credentialing,2023-12-18,,2026-02-08,555-944-8952,1380 Market Center Dr,Santa Fe,72434
+PRV100169,1501044774,727953682,Provider Group 170,Summit Clinic,Orthopedics,TX,In Network,2023-03-10,,2026-01-12,555-718-5698,2297 Market Center Dr,Houston,89426
+PRV100170,1938051390,000000000,Provider Group 171,Unity Network,Cardiology,TX,In Network,2024-06-07,,2026-02-10,555-992-5969,8617 Market Center Dr,Austin,80236
+PRV100171,1152312102,795575454,Provider Group 172,NorthStar Health,Emergency Medicine,TX,Pending Credentialing,2024-06-09,,2026-04-08,555-713-2905,4566 Market Center Dr,Santa Fe,81059
+PRV100172,1497330075,733024146,Provider Group 173,Summit Clinic,Dermatology,TX,In Network,2024-10-30,,2026-01-27,555-796-8374,5511 Market Center Dr,Little Rock,78272
+PRV100173,1696320374,783377873,Provider Group 174,Lakeside Medical,Cardiology,TX,In Network,2023-09-22,,2026-04-03,555-742-5486,4681 Market Center Dr,Baton Rouge,75418
+PRV100174,1495625870,820835503,Provider Group 175,CareFirst Group,Radiology,NM,In Network,2023-08-30,,2026-01-27,555-358-1304,2101 Market Center Dr,Tulsa,88967
+PRV100175,1166214093,746513987,Provider Group 176,CareFirst Group,Behavioral Health,TX,In Network,2023-02-25,,2026-01-19,555-701-7146,8280 Market Center Dr,Tulsa,79779
+PRV100176,1381021225,767647379,Provider Group 177,Unity Network,Primary Care,TX,Out of Network,2023-11-20,,2026-01-27,555-817-9553,7606 Market Center Dr,Houston,83494
+PRV100177,1238766265,773502361,Provider Group 178,Unity Network,Behavioral Health,TX,In Network,2024-01-06,,2026-02-02,555-597-8461,6869 Market Center Dr,Baton Rouge,70746
+PRV100178,,801010777,Provider Group 179,Lakeside Medical,Cardiology,TX,Pending Credentialing,2024-08-11,,2026-01-12,555-772-3494,3596 Market Center Dr,Austin,75518
+PRV100179,1683700661,773278489,Provider Group 180,Summit Clinic,Cardiology,TX,Pending Credentialing,2024-08-10,,2026-03-02,555-875-1479,6466 Market Center Dr,Santa Fe,86079
+PRV100180,1630282592,847388922,Provider Group 181,Summit Clinic,Endocrinology,OK,Pending Credentialing,2023-04-20,,2026-02-04,555-678-9462,9536 Market Center Dr,Austin,71756
+PRV100181,1607196430,765499112,Provider Group 182,Lakeside Medical,Radiology,TX,In Network,2023-08-11,,2026-03-16,555-726-9432,6532 Market Center Dr,Tulsa,72028
+PRV100182,1959692582,786779350,Provider Group 183,NorthStar Health,Cardiology,NM,In Network,2024-02-03,,2026-02-20,555-244-5791,4992 Market Center Dr,Houston,86195
+PRV100183,1118005901,775892815,Provider Group 184,NorthStar Health,Emergency Medicine,AR,Pending Credentialing,2023-09-19,,2026-02-15,555-823-6780,2777 Market Center Dr,Little Rock,76174
+PRV100184,1338943805,736583158,Provider Group 185,Summit Clinic,Dermatology,TX,In Network,2023-01-20,,2026-02-18,555-903-5162,5275 Market Center Dr,Little Rock,75477
+PRV100185,1961897663,837148668,Provider Group 186,CareFirst Group,Emergency Medicine,TX,In Network,2024-10-21,,2026-01-16,555-745-4777,3779 Market Center Dr,Santa Fe,81305
+PRV100186,1366263536,747089232,Provider Group 187,Unity Network,Radiology,TX,Out of Network,2024-07-24,,2026-03-15,555-896-2074,6150 Market Center Dr,Baton Rouge,73898
+PRV100187,1908580689,759375294,Provider Group 188,CareFirst Group,Orthopedics,OK,In Network,2024-02-10,,2026-01-10,555-403-1870,552 Market Center Dr,Austin,70859
+PRV100188,1495065658,858550390,Provider Group 189,Unity Network,Dermatology,TX,Out of Network,2023-09-05,,2026-03-16,555-760-3094,1982 Market Center Dr,Austin,70088
+PRV100189,1699707132,889771584,Provider Group 190,Lakeside Medical,Dermatology,NM,Pending Credentialing,2024-10-19,,2026-04-14,555-453-8528,7889 Market Center Dr,Santa Fe,71586
+PRV100190,1457417485,834168631,Provider Group 191,Summit Clinic,Radiology,LA,Out of Network,2023-01-28,,2026-03-21,555-487-2312,3868 Market Center Dr,Tulsa,73170
+PRV100191,1265869961,883269602,Provider Group 192,NorthStar Health,Cardiology,NM,In Network,2023-12-15,,2026-02-16,555-216-3040,4386 Market Center Dr,Dallas,83921
+PRV100192,1764229452,870838125,Provider Group 193,CareFirst Group,Orthopedics,OK,Pending Credentialing,2024-09-16,,2026-02-02,555-930-5936,5484 Market Center Dr,Baton Rouge,75958
+PRV100193,1969176376,796182085,Provider Group 194,Summit Clinic,Cardiology,AR,In Network,2025-01-13,,2026-04-01,555-994-2935,4438 Market Center Dr,Little Rock,71435
+PRV100194,1263524860,854058034,Provider Group 195,Unity Network,Orthopedics,TX,Out of Network,2023-07-16,,2026-01-27,555-480-2468,7609 Market Center Dr,Dallas,70288
+PRV100195,1778750903,765672240,Provider Group 196,Summit Clinic,Cardiology,TX,Out of Network,2024-05-22,,2026-02-19,555-518-6069,2528 Market Center Dr,Baton Rouge,79541
+PRV100196,1261140000,792099409,Provider Group 197,NorthStar Health,Primary Care,TX,Out of Network,2023-05-28,,2026-03-21,555-845-4312,7607 Market Center Dr,Little Rock,86801
+PRV100197,1716890188,807086957,Provider Group 198,Lakeside Medical,Endocrinology,AR,In Network,2023-04-01,,2026-04-06,555-816-6634,2173 Market Center Dr,Little Rock,76773
+PRV100198,1789006561,892098602,Provider Group 199,NorthStar Health,Primary Care,OK,In Network,2023-10-03,,2026-04-06,555-433-9208,3768 Market Center Dr,Santa Fe,71276
+PRV100199,1449361501,869712096,Provider Group 200,NorthStar Health,Endocrinology,NM,In Network,2024-11-21,,2026-01-09,555-546-2358,5918 Market Center Dr,Tulsa,74561
+PRV100200,1736919597,797850593,Provider Group 201,Summit Clinic,Primary Care,TX,In Network,2024-06-21,,2026-04-04,555-969-9219,8870 Market Center Dr,Tulsa,79986
+PRV100201,1272241561,830517467,Provider Group 202,Summit Clinic,Emergency Medicine,AR,In Network,2024-01-17,,2026-01-11,555-239-9121,2402 Market Center Dr,Little Rock,73775
+PRV100202,1079253513,740471299,Provider Group 203,Summit Clinic,Orthopedics,OK,In Network,2023-08-09,,2026-03-02,555-956-8460,5914 Market Center Dr,Austin,89568
+PRV100203,1447023719,860878364,Provider Group 204,Unity Network,Dermatology,OK,In Network,2023-04-21,,2026-04-07,555-403-6680,735 Market Center Dr,Austin,85267
+PRV100204,1902602395,810607590,Provider Group 205,Summit Clinic,Orthopedics,AR,Out of Network,2023-07-31,,2026-03-09,555-630-6580,846 Market Center Dr,Baton Rouge,76891
+PRV100205,1127576849,806544454,Provider Group 206,Summit Clinic,Behavioral Health,TX,Pending Credentialing,2023-04-30,,2026-04-09,555-692-6752,7697 Market Center Dr,Austin,89029
+PRV100206,1455776289,853256704,Provider Group 207,NorthStar Health,Behavioral Health,TX,In Network,2023-05-26,,2026-02-05,555-610-7213,7216 Market Center Dr,Tulsa,76500
+PRV100207,1704032059,826583525,Provider Group 208,NorthStar Health,Dermatology,OK,Out of Network,2024-06-20,,2026-02-02,555-620-1148,3826 Market Center Dr,Austin,72803
+PRV100208,1202363364,714493415,Provider Group 209,CareFirst Group,Behavioral Health,TX,In Network,2023-04-14,,2026-02-03,555-228-9621,6266 Market Center Dr,Austin,88764
+PRV100209,1721616397,757631122,Provider Group 210,Unity Network,Dermatology,TX,In Network,2023-02-06,,2026-02-06,555-926-6269,3863 Market Center Dr,Little Rock,89192
+PRV100210,1305956623,735343793,Provider Group 211,NorthStar Health,Emergency Medicine,TX,In Network,2024-02-28,,2026-03-12,555-339-8032,2844 Market Center Dr,Baton Rouge,76252
+PRV100211,1808660745,000000000,Provider Group 212,CareFirst Group,Behavioral Health,TX,Out of Network,2023-08-12,,2026-02-16,555-314-4395,4369 Market Center Dr,Tulsa,81894
+PRV100212,,707029434,Provider Group 213,Summit Clinic,Orthopedics,NM,Terminated,2023-12-21,2024-05-08,2026-03-18,555-463-1111,3187 Market Center Dr,Dallas,73465
+PRV100213,1546907271,000000000,Provider Group 214,NorthStar Health,Cardiology,OK,Out of Network,2023-04-20,,2026-02-12,555-844-5587,8168 Market Center Dr,Austin,82832
+PRV100214,1176772782,819489006,Provider Group 215,Lakeside Medical,Orthopedics,TX,Pending Credentialing,2023-06-13,,2026-02-01,555-452-5564,4175 Market Center Dr,Austin,83801
+PRV100215,1463205908,838959625,Provider Group 216,Unity Network,Cardiology,TX,Terminated,2023-12-11,2024-09-28,2026-01-19,555-200-4932,3275 Market Center Dr,Santa Fe,84197
+PRV100216,1856614283,800660979,Provider Group 217,Summit Clinic,Cardiology,TX,In Network,2024-06-22,,2026-02-26,555-615-4057,5407 Market Center Dr,Houston,81374
+PRV100217,1019523991,872143812,Provider Group 218,NorthStar Health,Endocrinology,OK,In Network,2023-11-20,,2026-04-04,555-863-3248,7603 Market Center Dr,Houston,84081
+PRV100218,1758519529,883788016,Provider Group 219,Unity Network,Primary Care,AR,In Network,2024-02-27,,2026-03-31,555-310-5747,2809 Market Center Dr,Dallas,81100
+PRV100219,1492762391,726420567,Provider Group 220,Lakeside Medical,Behavioral Health,AR,Terminated,2024-02-12,2024-09-02,2026-01-26,555-908-4377,9400 Market Center Dr,Tulsa,86395
+PRV100220,1719462955,890502217,Provider Group 221,Unity Network,Emergency Medicine,TX,In Network,2023-07-29,,2026-02-19,555-237-9728,4688 Market Center Dr,Santa Fe,73591
+PRV100221,,822875947,Provider Group 222,Lakeside Medical,Endocrinology,TX,In Network,2023-08-07,,2026-03-15,555-554-2556,6641 Market Center Dr,Houston,79668
+PRV100222,1432093039,827243830,Provider Group 223,CareFirst Group,Cardiology,TX,Pending Credentialing,2023-11-29,,2026-03-05,555-691-3876,9575 Market Center Dr,Little Rock,78327
+PRV100223,1308667200,719019149,Provider Group 224,Lakeside Medical,Cardiology,OK,In Network,2023-01-25,,2026-01-07,555-949-3645,4373 Market Center Dr,Austin,80666
+PRV100224,1140224270,824374375,Provider Group 225,Lakeside Medical,Orthopedics,TX,Out of Network,2024-06-18,,2026-03-03,555-639-5889,2078 Market Center Dr,Austin,72841
+PRV100225,1584097968,845143124,Provider Group 226,Unity Network,Dermatology,LA,In Network,2024-04-24,,2026-01-04,555-393-5493,7502 Market Center Dr,Baton Rouge,76476
+PRV100226,1094694692,816158225,Provider Group 227,NorthStar Health,Endocrinology,OK,Terminated,2023-08-27,2025-05-27,2026-01-12,555-287-6793,165 Market Center Dr,Dallas,89081
+PRV100227,1649846600,716898643,Provider Group 228,NorthStar Health,Cardiology,TX,Pending Credentialing,2023-10-19,,2026-03-09,555-805-9549,4632 Market Center Dr,Tulsa,72105
+PRV100228,1628745286,804645489,Provider Group 229,Lakeside Medical,Cardiology,TX,In Network,2023-09-14,,2026-01-10,555-460-3566,9800 Market Center Dr,Houston,82705
+PRV100229,1084444320,887187963,Provider Group 230,Summit Clinic,Orthopedics,TX,Out of Network,2024-05-23,,2026-02-04,555-638-7234,4202 Market Center Dr,Dallas,83292
+PRV100230,1757487894,844683301,Provider Group 231,Summit Clinic,Emergency Medicine,TX,In Network,2024-08-15,,2026-03-02,555-992-1225,6871 Market Center Dr,Tulsa,79489
+PRV100231,1415807401,727481585,Provider Group 232,Unity Network,Primary Care,TX,In Network,2023-03-26,,2026-03-09,555-390-3361,5299 Market Center Dr,Santa Fe,70672
+PRV100232,1041614173,891987699,Provider Group 233,Lakeside Medical,Behavioral Health,LA,In Network,2023-11-19,,2026-02-15,555-404-5173,2225 Market Center Dr,Dallas,70687
+PRV100233,1179456498,891776048,Provider Group 234,Lakeside Medical,Primary Care,TX,Out of Network,2023-01-11,,2026-01-09,555-897-1278,3245 Market Center Dr,Baton Rouge,75512
+PRV100234,1493990818,733879105,Provider Group 235,NorthStar Health,Cardiology,TX,In Network,2023-12-19,,2026-03-24,555-851-6558,5282 Market Center Dr,Tulsa,72050
+PRV100235,1188225171,860176834,Provider Group 236,CareFirst Group,Endocrinology,OK,In Network,2023-07-13,,2026-04-09,555-691-7104,1131 Market Center Dr,Baton Rouge,71884
+PRV100236,1329861211,781343420,Provider Group 237,Unity Network,Primary Care,LA,In Network,2023-09-19,,2026-04-03,555-292-7719,4207 Market Center Dr,Dallas,73202
+PRV100237,1660599042,818736400,Provider Group 238,Summit Clinic,Orthopedics,TX,In Network,2023-12-23,,2026-03-19,555-398-5648,4206 Market Center Dr,Santa Fe,73814
+PRV100238,1144524188,789037261,Provider Group 239,CareFirst Group,Endocrinology,NM,In Network,2023-09-10,,2026-02-11,555-740-6434,8364 Market Center Dr,Dallas,86768
+PRV100239,1677702940,856524820,Provider Group 240,Lakeside Medical,Dermatology,AR,In Network,2023-11-04,,2026-04-02,555-458-4564,1326 Market Center Dr,Santa Fe,82773
+PRV100240,1103402967,899331970,Provider Group 241,Unity Network,Primary Care,OK,In Network,2024-08-19,,2026-02-20,555-580-1371,8441 Market Center Dr,Little Rock,70608
+PRV100241,1175185178,859022966,Provider Group 242,CareFirst Group,Behavioral Health,LA,Pending Credentialing,2024-09-24,,2026-01-14,555-780-1899,4162 Market Center Dr,Houston,82568
+PRV100242,1587644571,886274284,Provider Group 243,NorthStar Health,Endocrinology,TX,In Network,2023-01-05,,2026-03-30,555-566-6894,6547 Market Center Dr,Dallas,72734
+PRV100243,1793483233,889205411,Provider Group 244,Lakeside Medical,Behavioral Health,AR,In Network,2023-10-22,,2026-02-02,555-264-9959,5613 Market Center Dr,Little Rock,78420
+PRV100244,1170592968,718021086,Provider Group 245,NorthStar Health,Dermatology,TX,Pending Credentialing,2024-10-22,,2026-04-08,555-501-1142,3067 Market Center Dr,Dallas,70760
+PRV100245,1299992790,750676670,Provider Group 246,NorthStar Health,Dermatology,AR,In Network,2024-02-18,,2026-02-07,555-726-6017,9313 Market Center Dr,Little Rock,71803
+PRV100246,1925120117,844371313,Provider Group 247,NorthStar Health,Radiology,OK,Out of Network,2023-06-10,,2026-04-01,555-711-7758,2321 Market Center Dr,Baton Rouge,72651
+PRV100247,1989683689,818015178,Provider Group 248,CareFirst Group,Cardiology,TX,In Network,2024-04-07,,2026-02-25,555-580-8440,458 Market Center Dr,Austin,78667
+PRV100248,1581061138,710029234,Provider Group 249,CareFirst Group,Emergency Medicine,TX,Pending Credentialing,2023-04-24,,2026-02-18,555-495-5906,7525 Market Center Dr,Austin,79261
+PRV100249,1447038151,719009839,Provider Group 250,Lakeside Medical,Endocrinology,LA,Out of Network,2023-01-18,,2026-01-31,555-326-6578,6251 Market Center Dr,Austin,77054
+PRV100250,1346869804,804109477,Provider Group 251,Lakeside Medical,Cardiology,OK,Pending Credentialing,2024-05-08,,2026-03-28,555-409-7269,8915 Market Center Dr,Austin,82402
+PRV100251,1612451918,823233139,Provider Group 252,Unity Network,Emergency Medicine,TX,In Network,2024-02-06,,2026-01-06,555-840-8729,4631 Market Center Dr,Dallas,84408
+PRV100252,1590915490,733543868,Provider Group 253,Summit Clinic,Emergency Medicine,LA,In Network,2024-08-13,,2026-02-18,555-942-2100,266 Market Center Dr,Austin,84573
+PRV100253,1294753033,734258260,Provider Group 254,CareFirst Group,Radiology,NM,Out of Network,2023-09-26,,2026-02-07,555-310-9334,300 Market Center Dr,Little Rock,81579
+PRV100254,1022803870,725868044,Provider Group 255,Lakeside Medical,Orthopedics,OK,In Network,2024-10-28,,2026-02-26,555-504-1234,4388 Market Center Dr,Houston,80910
+PRV100255,1151498306,812990121,Provider Group 256,Unity Network,Behavioral Health,TX,In Network,2023-11-25,,2026-01-26,555-429-8524,2570 Market Center Dr,Baton Rouge,79830
+PRV100256,1958559212,701570728,Provider Group 257,NorthStar Health,Emergency Medicine,TX,In Network,2024-07-29,,2026-03-10,555-483-1690,9228 Market Center Dr,Baton Rouge,74758
+PRV100257,1418154912,814486102,Provider Group 258,Lakeside Medical,Cardiology,NM,Terminated,2023-03-20,2024-05-02,2026-02-09,555-776-2751,1272 Market Center Dr,Baton Rouge,79739
+PRV100258,1482303436,795185732,Provider Group 259,Unity Network,Emergency Medicine,TX,In Network,2023-03-17,,2026-01-19,555-481-1035,8819 Market Center Dr,Tulsa,70201
+PRV100259,1467107552,793197030,Provider Group 260,CareFirst Group,Endocrinology,NM,In Network,2024-09-02,,2026-01-20,555-680-5006,2246 Market Center Dr,Houston,89324
+PRV100260,1782735226,835855251,Provider Group 261,Summit Clinic,Radiology,TX,Out of Network,2024-10-12,,2026-03-14,555-892-4008,1281 Market Center Dr,Santa Fe,77401
+PRV100261,1064956566,804526354,Provider Group 262,CareFirst Group,Orthopedics,OK,In Network,2025-01-05,,2026-01-27,555-363-2493,2817 Market Center Dr,Austin,85125
+PRV100262,1082729999,845549750,Provider Group 263,CareFirst Group,Dermatology,TX,In Network,2023-09-11,,2026-02-01,555-359-5059,1526 Market Center Dr,Tulsa,89133
+PRV100263,1275847245,852784677,Provider Group 264,Lakeside Medical,Primary Care,TX,In Network,2023-01-18,,2026-03-06,555-269-4620,4072 Market Center Dr,Tulsa,79939
+PRV100264,1486658330,884023548,Provider Group 265,NorthStar Health,Endocrinology,LA,In Network,2025-02-03,,2026-02-03,555-882-7908,3371 Market Center Dr,Baton Rouge,87235
+PRV100265,1671124039,859848942,Provider Group 266,Lakeside Medical,Orthopedics,OK,In Network,2024-04-14,,2026-02-09,555-709-9037,5336 Market Center Dr,Tulsa,79583
+PRV100266,1490706993,803541237,Provider Group 267,NorthStar Health,Primary Care,OK,Pending Credentialing,2023-07-12,,2026-01-25,555-823-6872,5416 Market Center Dr,Baton Rouge,72645
+PRV100267,1441168076,798430642,Provider Group 268,Unity Network,Emergency Medicine,AR,Out of Network,2024-08-18,,2026-02-05,555-889-2119,109 Market Center Dr,Santa Fe,70529
+PRV100268,1937826453,747141717,Provider Group 269,Lakeside Medical,Radiology,AR,In Network,2024-12-06,,2026-03-13,555-853-3658,1336 Market Center Dr,Houston,72712
+PRV100269,1161018943,819918687,Provider Group 270,CareFirst Group,Dermatology,NM,In Network,2023-08-11,,2026-02-25,555-785-9218,1702 Market Center Dr,Santa Fe,88849
+PRV100270,,727827088,Provider Group 271,Summit Clinic,Primary Care,TX,In Network,2024-08-23,,2026-04-14,555-596-1798,2027 Market Center Dr,Austin,79501
+PRV100271,1542244668,886247246,Provider Group 272,Summit Clinic,Emergency Medicine,OK,Terminated,2024-09-06,2026-07-11,2026-03-22,555-495-4661,1026 Market Center Dr,Santa Fe,76383
+PRV100272,1473489400,869008850,Provider Group 273,Lakeside Medical,Radiology,NM,Pending Credentialing,2024-01-27,,2026-01-01,555-948-9481,3214 Market Center Dr,Austin,78920
+PRV100273,1807597441,723946717,Provider Group 274,CareFirst Group,Emergency Medicine,TX,Pending Credentialing,2024-05-08,,2026-02-08,555-654-9555,5541 Market Center Dr,Baton Rouge,75118
+PRV100274,1266975662,857191175,Provider Group 275,Unity Network,Emergency Medicine,TX,In Network,2023-07-30,,2026-01-30,555-548-4700,3157 Market Center Dr,Houston,87410
+PRV100275,1953772861,723420713,Provider Group 276,Summit Clinic,Cardiology,NM,In Network,2024-12-25,,2026-03-02,555-868-7005,3357 Market Center Dr,Santa Fe,89987
+PRV100276,1331568996,844245037,Provider Group 277,Summit Clinic,Cardiology,OK,In Network,2025-02-05,,2026-01-27,555-617-5110,4748 Market Center Dr,Dallas,71698
+PRV100277,1545004480,717541802,Provider Group 278,Unity Network,Endocrinology,OK,In Network,2025-02-04,,2026-04-11,555-763-7780,5528 Market Center Dr,Tulsa,84373
+PRV100278,1520672401,797638683,Provider Group 279,Summit Clinic,Dermatology,AR,In Network,2024-07-28,,2026-01-31,555-591-1284,3376 Market Center Dr,Santa Fe,76711
+PRV100279,1849777894,831572656,Provider Group 280,NorthStar Health,Behavioral Health,OK,In Network,2023-02-03,,2026-02-23,555-281-2297,2295 Market Center Dr,Dallas,70947
+PRV100280,1438911459,845762167,Provider Group 281,CareFirst Group,Orthopedics,TX,Terminated,2023-10-13,2025-03-15,2026-01-12,555-569-6527,4152 Market Center Dr,Austin,88443
+PRV100281,1284558958,783721659,Provider Group 282,NorthStar Health,Radiology,TX,In Network,2023-12-14,,2026-04-05,555-842-3092,339 Market Center Dr,Dallas,71237
+PRV100282,1021612079,884324692,Provider Group 283,CareFirst Group,Emergency Medicine,TX,In Network,2025-01-18,,2026-04-05,555-828-6993,4975 Market Center Dr,Houston,74117
+PRV100283,1363678253,854864282,Provider Group 284,Unity Network,Primary Care,TX,Out of Network,2024-03-02,,2026-03-24,555-241-4160,9418 Market Center Dr,Houston,70510
+PRV100284,1826291923,741652951,Provider Group 285,CareFirst Group,Dermatology,NM,In Network,2024-02-23,,2026-02-05,555-441-8978,4039 Market Center Dr,Little Rock,79425
+PRV100285,1009916196,834246281,Provider Group 286,Lakeside Medical,Endocrinology,NM,Out of Network,2023-04-25,,2026-01-06,555-936-8372,1172 Market Center Dr,Austin,81991
+PRV100286,1896160770,846106916,Provider Group 287,NorthStar Health,Orthopedics,TX,In Network,2024-09-11,,2026-03-15,555-621-5435,7099 Market Center Dr,Austin,76413
+PRV100287,1542827090,766727551,Provider Group 288,Unity Network,Orthopedics,TX,Pending Credentialing,2023-09-20,,2026-02-14,555-448-7955,1355 Market Center Dr,Austin,71431
+PRV100288,,847646263,Provider Group 289,NorthStar Health,Endocrinology,NM,In Network,2023-03-13,,2026-04-13,555-268-3439,2016 Market Center Dr,Santa Fe,72322
+PRV100289,1302179328,879673308,Provider Group 290,NorthStar Health,Primary Care,TX,In Network,2025-02-09,,2026-03-14,555-308-5447,1550 Market Center Dr,Santa Fe,88666
+PRV100290,1554036142,863422856,Provider Group 291,NorthStar Health,Behavioral Health,OK,In Network,2023-05-29,,2026-02-25,555-439-2777,8847 Market Center Dr,Austin,86117
+PRV100291,1315692168,852506428,Provider Group 292,NorthStar Health,Behavioral Health,TX,In Network,2023-01-13,,2026-04-13,555-500-8747,9813 Market Center Dr,Austin,88737
+PRV100292,1108575740,826899486,Provider Group 293,CareFirst Group,Emergency Medicine,LA,In Network,2023-03-02,,2026-03-25,555-645-8406,5738 Market Center Dr,Dallas,80615
+PRV100293,1672240092,754106987,Provider Group 294,CareFirst Group,Cardiology,TX,In Network,2023-12-19,,2026-02-17,555-930-9118,6214 Market Center Dr,Santa Fe,80920
+PRV100294,1118874251,859044588,Provider Group 295,Lakeside Medical,Behavioral Health,LA,In Network,2023-03-22,,2026-01-01,555-480-8896,6489 Market Center Dr,Little Rock,85719
+PRV100295,1281233783,772838403,Provider Group 296,NorthStar Health,Cardiology,TX,Out of Network,2024-10-19,,2026-01-09,555-926-9635,6141 Market Center Dr,Baton Rouge,82332
+PRV100296,1243873250,806439363,Provider Group 297,NorthStar Health,Emergency Medicine,OK,In Network,2024-02-04,,2026-02-15,555-480-3054,5486 Market Center Dr,Houston,78728
+PRV100297,1659422633,762887995,Provider Group 298,Lakeside Medical,Radiology,TX,In Network,2023-09-10,,2026-02-28,555-666-9385,9867 Market Center Dr,Little Rock,75837
+PRV100298,1730295586,762603414,Provider Group 299,NorthStar Health,Behavioral Health,TX,In Network,2023-01-03,,2026-01-03,555-919-6140,7357 Market Center Dr,Dallas,79709
+PRV100299,1726994613,731522329,Provider Group 300,Summit Clinic,Behavioral Health,OK,Pending Credentialing,2024-01-10,,2026-01-13,555-319-4802,975 Market Center Dr,Little Rock,71279
+PRV100300,1938761241,892259534,Provider Group 301,NorthStar Health,Cardiology,TX,In Network,2023-04-29,,2026-03-14,555-770-6042,3979 Market Center Dr,Little Rock,73848
+PRV100301,1768647490,729556674,Provider Group 302,Lakeside Medical,Endocrinology,TX,In Network,2025-02-01,,2026-03-19,555-476-4083,9746 Market Center Dr,Houston,84748
+PRV100302,1320679442,717251762,Provider Group 303,Lakeside Medical,Radiology,TX,Pending Credentialing,2023-08-16,,2026-01-03,555-247-3596,4095 Market Center Dr,Little Rock,87360
+PRV100303,1107740945,000000000,Provider Group 304,Lakeside Medical,Orthopedics,TX,In Network,2024-01-06,,2026-02-22,555-734-3171,2119 Market Center Dr,Little Rock,72035
+PRV100304,1614642827,811002632,Provider Group 305,NorthStar Health,Behavioral Health,TX,Out of Network,2023-01-15,,2026-01-08,555-993-1741,8697 Market Center Dr,Tulsa,71938
+PRV100305,1916011844,787580806,Provider Group 306,NorthStar Health,Radiology,AR,In Network,2023-04-13,,2026-03-16,555-670-5468,6267 Market Center Dr,Austin,71711
+PRV100306,1975155318,847498269,Provider Group 307,Unity Network,Radiology,TX,In Network,2023-06-11,,2026-03-28,555-865-8988,5668 Market Center Dr,Dallas,85830
+PRV100307,1230213990,776663964,Provider Group 308,NorthStar Health,Behavioral Health,NM,In Network,2023-02-10,,2026-04-01,555-634-6670,4258 Market Center Dr,Santa Fe,76224
+PRV100308,1236455439,725584323,Provider Group 309,CareFirst Group,Orthopedics,AR,Pending Credentialing,2024-07-20,,2026-03-03,555-758-5688,1331 Market Center Dr,Austin,76534
+PRV100309,1037412556,845937140,Provider Group 310,CareFirst Group,Radiology,TX,In Network,2025-01-07,,2026-03-07,555-347-4856,3900 Market Center Dr,Houston,70249
+PRV100310,,735199899,Provider Group 311,Lakeside Medical,Radiology,LA,In Network,2025-02-07,,2026-04-07,555-393-5179,4430 Market Center Dr,Little Rock,89451
+PRV100311,1554852468,810598612,Provider Group 312,Lakeside Medical,Dermatology,NM,In Network,2023-07-27,,2026-03-05,555-691-2883,9318 Market Center Dr,Austin,78680
+PRV100312,1546803284,889813226,Provider Group 313,Summit Clinic,Primary Care,OK,In Network,2024-09-07,,2026-02-15,555-399-8405,3141 Market Center Dr,Houston,85948
+PRV100313,1370922283,887227996,Provider Group 314,Summit Clinic,Behavioral Health,TX,In Network,2024-01-29,,2026-03-20,555-501-2785,1577 Market Center Dr,Little Rock,84152
+PRV100314,1309955438,772156597,Provider Group 315,Lakeside Medical,Dermatology,TX,In Network,2023-02-05,,2026-03-03,555-769-7448,4332 Market Center Dr,Little Rock,72835
+PRV100315,1829789742,856060297,Provider Group 316,Lakeside Medical,Endocrinology,TX,In Network,2023-03-12,,2026-03-29,555-860-7839,9969 Market Center Dr,Little Rock,86026
+PRV100316,1460033931,822535159,Provider Group 317,NorthStar Health,Dermatology,OK,In Network,2024-03-03,,2026-02-24,555-992-6173,4873 Market Center Dr,Dallas,81005
+PRV100317,1808251471,795873912,Provider Group 318,CareFirst Group,Orthopedics,AR,In Network,2023-11-27,,2026-04-01,555-429-8765,3852 Market Center Dr,Tulsa,82085
+PRV100318,1963211868,727985623,Provider Group 319,Summit Clinic,Dermatology,AR,In Network,2023-01-07,,2026-01-04,555-411-3619,6701 Market Center Dr,Tulsa,74006
+PRV100319,1317138892,775271894,Provider Group 320,NorthStar Health,Cardiology,TX,In Network,2024-12-26,,2026-01-03,555-861-8933,6522 Market Center Dr,Little Rock,86936
+PRV100320,1202738313,830383615,Provider Group 321,Lakeside Medical,Primary Care,LA,In Network,2024-07-23,,2026-01-10,555-471-7563,3062 Market Center Dr,Austin,88632
+PRV100321,1952899394,897326307,Provider Group 322,Unity Network,Radiology,TX,In Network,2024-01-27,,2026-02-27,555-936-8187,9681 Market Center Dr,Austin,78129
+PRV100322,1634831087,700978115,Provider Group 323,NorthStar Health,Endocrinology,AR,In Network,2025-02-08,,2026-03-15,555-203-6980,5969 Market Center Dr,Baton Rouge,71849
+PRV100323,1290917837,843552046,Provider Group 324,CareFirst Group,Emergency Medicine,TX,In Network,2025-01-27,,2026-01-22,555-335-8616,670 Market Center Dr,Little Rock,86974
+PRV100324,1621859988,869267372,Provider Group 325,Summit Clinic,Dermatology,AR,In Network,2025-01-29,,2026-01-16,555-253-9936,4134 Market Center Dr,Baton Rouge,87746
+PRV100325,1515057128,784760737,Provider Group 326,NorthStar Health,Primary Care,NM,In Network,2023-07-21,,2026-03-31,555-341-4781,9235 Market Center Dr,Austin,80128
+PRV100326,1905532188,723695715,Provider Group 327,NorthStar Health,Endocrinology,TX,Out of Network,2024-11-18,,2026-03-19,555-387-8324,3993 Market Center Dr,Santa Fe,81582
+PRV100327,1255965090,754193436,Provider Group 328,NorthStar Health,Behavioral Health,TX,In Network,2024-01-29,,2026-03-09,555-514-7700,5720 Market Center Dr,Austin,74460
+PRV100328,1991382799,870106734,Provider Group 329,Unity Network,Orthopedics,NM,Out of Network,2024-07-20,,2026-02-20,555-253-5075,6164 Market Center Dr,Little Rock,71349
+PRV100329,1936043568,875586983,Provider Group 330,NorthStar Health,Endocrinology,TX,In Network,2024-11-01,,2026-02-13,555-927-9341,7072 Market Center Dr,Austin,88881
+PRV100330,1180701996,827414776,Provider Group 331,NorthStar Health,Radiology,OK,Out of Network,2023-05-08,,2026-01-02,555-366-4549,8735 Market Center Dr,Santa Fe,79658
+PRV100331,1164607817,724548098,Provider Group 332,NorthStar Health,Radiology,AR,In Network,2023-12-16,,2026-01-19,555-526-6088,1576 Market Center Dr,Houston,75499
+PRV100332,1533156832,724384335,Provider Group 333,NorthStar Health,Orthopedics,OK,In Network,2023-04-11,,2026-04-04,555-629-1953,5215 Market Center Dr,Baton Rouge,83863
+PRV100333,1044910619,795634422,Provider Group 334,CareFirst Group,Endocrinology,TX,In Network,2023-08-07,,2026-02-04,555-809-3031,5380 Market Center Dr,Houston,70524
+PRV100334,1298797959,000000000,Provider Group 335,NorthStar Health,Behavioral Health,TX,Pending Credentialing,2023-11-19,,2026-03-14,555-451-8565,1608 Market Center Dr,Baton Rouge,71598
+PRV100335,1435097059,000000000,Provider Group 336,CareFirst Group,Dermatology,TX,In Network,2024-10-29,,2026-03-14,555-751-4568,6767 Market Center Dr,Tulsa,74853
+PRV100336,1969373308,837219272,Provider Group 337,CareFirst Group,Emergency Medicine,AR,In Network,2024-11-03,,2026-02-01,555-929-4546,1269 Market Center Dr,Dallas,79012
+PRV100337,1992375562,808902003,Provider Group 338,Summit Clinic,Radiology,TX,In Network,2023-11-01,,2026-01-21,555-651-3213,4616 Market Center Dr,Austin,77333
+PRV100338,1891677265,702460537,Provider Group 339,NorthStar Health,Cardiology,TX,Out of Network,2023-09-14,,2026-03-13,555-346-5424,3369 Market Center Dr,Little Rock,73746
+PRV100339,1090928824,719135508,Provider Group 340,Unity Network,Orthopedics,TX,In Network,2024-02-18,,2026-01-09,555-649-8251,1634 Market Center Dr,Austin,77026
+PRV100340,1748608018,790863591,Provider Group 341,CareFirst Group,Orthopedics,AR,In Network,2024-12-12,,2026-02-20,555-512-9055,8240 Market Center Dr,Austin,76677
+PRV100341,1845642705,844517086,Provider Group 342,NorthStar Health,Endocrinology,TX,In Network,2025-01-31,,2026-04-03,555-685-1630,2516 Market Center Dr,Tulsa,80492
+PRV100342,1890792489,865079901,Provider Group 343,Summit Clinic,Radiology,NM,Pending Credentialing,2023-06-26,,2026-03-15,555-790-6172,2626 Market Center Dr,Austin,81254
+PRV100343,1223417944,786260318,Provider Group 344,Unity Network,Orthopedics,LA,In Network,2023-05-26,,2026-03-21,555-511-5204,8557 Market Center Dr,Dallas,87661
+PRV100344,1893446638,759071804,Provider Group 345,Lakeside Medical,Radiology,NM,In Network,2024-07-05,,2026-01-08,555-441-6527,8785 Market Center Dr,Little Rock,86134
+PRV100345,1115980904,893662068,Provider Group 346,Unity Network,Radiology,AR,Terminated,2023-08-24,2024-11-20,2026-01-20,555-652-5025,441 Market Center Dr,Little Rock,75846
+PRV100346,1518858359,791709615,Provider Group 347,CareFirst Group,Behavioral Health,NM,In Network,2023-06-05,,2026-01-28,555-427-4587,2850 Market Center Dr,Baton Rouge,88052
+PRV100347,1315929051,763077943,Provider Group 348,CareFirst Group,Behavioral Health,AR,In Network,2023-01-25,,2026-01-30,555-597-5246,7117 Market Center Dr,Santa Fe,80414
+PRV100348,1022114177,788462824,Provider Group 349,Unity Network,Endocrinology,TX,In Network,2023-11-11,,2026-01-20,555-447-6237,7802 Market Center Dr,Dallas,73753
+PRV100349,1772012431,702418330,Provider Group 350,Lakeside Medical,Dermatology,NM,In Network,2023-11-02,,2026-04-12,555-381-5508,9992 Market Center Dr,Houston,76802
+PRV100350,1661661262,760385477,Provider Group 351,Summit Clinic,Cardiology,OK,In Network,2024-03-15,,2026-01-17,555-297-5248,5590 Market Center Dr,Austin,84834
+PRV100351,1410219922,803110890,Provider Group 352,Lakeside Medical,Radiology,OK,In Network,2023-06-06,,2026-03-15,555-826-8359,174 Market Center Dr,Santa Fe,86434
+PRV100352,1373657728,883688378,Provider Group 353,Summit Clinic,Dermatology,NM,Out of Network,2024-07-11,,2026-03-02,555-755-7710,8748 Market Center Dr,Tulsa,77482
+PRV100353,1886295916,847645213,Provider Group 354,CareFirst Group,Dermatology,AR,Out of Network,2024-06-14,,2026-03-05,555-252-4072,1694 Market Center Dr,Dallas,73151
+PRV100354,1094466667,856258806,Provider Group 355,NorthStar Health,Radiology,LA,In Network,2023-12-27,,2026-01-22,555-722-8204,1295 Market Center Dr,Little Rock,73837
+PRV100355,1736617357,808980339,Provider Group 356,Lakeside Medical,Endocrinology,OK,In Network,2023-05-22,,2026-02-01,555-665-8682,6773 Market Center Dr,Dallas,72070
+PRV100356,1746789610,722117682,Provider Group 357,Lakeside Medical,Orthopedics,TX,In Network,2024-01-31,,2026-03-04,555-418-2381,6077 Market Center Dr,Austin,83974
+PRV100357,1379991451,778185294,Provider Group 358,NorthStar Health,Behavioral Health,TX,Pending Credentialing,2024-06-10,,2026-01-31,555-269-6243,693 Market Center Dr,Baton Rouge,80059
+PRV100358,1262460515,899406930,Provider Group 359,NorthStar Health,Cardiology,TX,In Network,2023-10-18,,2026-03-13,555-731-3567,1775 Market Center Dr,Tulsa,79023
+PRV100359,1005307072,000000000,Provider Group 360,Lakeside Medical,Radiology,TX,In Network,2023-07-25,,2026-01-04,555-826-7651,5938 Market Center Dr,Baton Rouge,83437
+PRV100360,,875840003,Provider Group 361,NorthStar Health,Behavioral Health,TX,In Network,2024-01-31,,2026-01-07,555-487-3148,2627 Market Center Dr,Tulsa,86572
+PRV100361,1240970574,836899132,Provider Group 362,NorthStar Health,Orthopedics,TX,In Network,2023-10-05,,2026-03-17,555-793-7041,6870 Market Center Dr,Baton Rouge,85909
+PRV100362,,756781687,Provider Group 363,Summit Clinic,Radiology,LA,In Network,2023-11-09,,2026-03-05,555-336-3295,4176 Market Center Dr,Tulsa,72742
+PRV100363,1122757932,855597734,Provider Group 364,Summit Clinic,Behavioral Health,TX,Out of Network,2023-09-30,,2026-01-04,555-588-5599,5922 Market Center Dr,Dallas,81791
+PRV100364,1067642863,867379315,Provider Group 365,Summit Clinic,Behavioral Health,AR,In Network,2023-08-25,,2026-04-04,555-332-9536,4801 Market Center Dr,Dallas,87649
+PRV100365,1831112671,000000000,Provider Group 366,Lakeside Medical,Behavioral Health,OK,Pending Credentialing,2024-07-13,,2025-12-31,555-510-4431,3714 Market Center Dr,Baton Rouge,85476
+PRV100366,1891911452,721283906,Provider Group 367,Unity Network,Orthopedics,TX,In Network,2023-12-25,,2026-04-10,555-248-8880,3489 Market Center Dr,Dallas,76587
+PRV100367,1153284316,833149921,Provider Group 368,CareFirst Group,Cardiology,TX,Out of Network,2023-12-30,,2026-03-17,555-387-9881,7002 Market Center Dr,Houston,77853
+PRV100368,1746739455,899820945,Provider Group 369,NorthStar Health,Emergency Medicine,TX,Pending Credentialing,2024-05-24,,2026-04-13,555-596-8872,5191 Market Center Dr,Dallas,87803
+PRV100369,1179268307,704793307,Provider Group 370,NorthStar Health,Primary Care,AR,Terminated,2023-10-09,2024-12-12,2026-04-09,555-343-2492,5982 Market Center Dr,Houston,70657
+PRV100370,1367208996,833136946,Provider Group 371,Summit Clinic,Orthopedics,TX,In Network,2023-03-20,,2026-02-01,555-840-8376,5814 Market Center Dr,Little Rock,80507
+PRV100371,1599382790,727304912,Provider Group 372,NorthStar Health,Radiology,OK,In Network,2024-10-27,,2026-03-20,555-633-1289,2155 Market Center Dr,Austin,72321
+PRV100372,1719926789,830025002,Provider Group 373,CareFirst Group,Cardiology,AR,In Network,2023-02-13,,2026-01-22,555-954-4539,9140 Market Center Dr,Tulsa,87890
+PRV100373,1874562039,824662973,Provider Group 374,Unity Network,Radiology,AR,In Network,2024-03-22,,2026-02-18,555-947-8835,5674 Market Center Dr,Santa Fe,70774
+PRV100374,1044784837,718088145,Provider Group 375,NorthStar Health,Radiology,TX,In Network,2023-07-27,,2026-01-25,555-880-7198,7208 Market Center Dr,Dallas,70467
+PRV100375,1196434665,836145619,Provider Group 376,NorthStar Health,Radiology,TX,Terminated,2023-06-16,2024-02-12,2026-02-20,555-737-5794,8829 Market Center Dr,Dallas,76578
+PRV100376,1280508617,879406678,Provider Group 377,Unity Network,Orthopedics,TX,Terminated,2023-02-02,2024-05-04,2026-04-01,555-219-4490,9253 Market Center Dr,Austin,74003
+PRV100377,1310323672,872688731,Provider Group 378,CareFirst Group,Primary Care,TX,In Network,2024-12-03,,2026-02-14,555-783-8309,6700 Market Center Dr,Baton Rouge,79909
+PRV100378,1777404837,705799900,Provider Group 379,NorthStar Health,Endocrinology,TX,In Network,2023-12-01,,2026-01-09,555-647-7385,7891 Market Center Dr,Houston,75991
+PRV100379,,749183310,Provider Group 380,Unity Network,Orthopedics,OK,Pending Credentialing,2023-09-25,,2026-02-03,555-217-5215,4770 Market Center Dr,Little Rock,77125
+PRV100380,1499306984,748165611,Provider Group 381,Unity Network,Emergency Medicine,AR,Pending Credentialing,2024-08-01,,2026-03-23,555-605-9031,7403 Market Center Dr,Dallas,81297
+PRV100381,1500741185,790658465,Provider Group 382,CareFirst Group,Cardiology,OK,In Network,2023-01-31,,2026-02-23,555-448-3069,3283 Market Center Dr,Baton Rouge,81211
+PRV100382,,728604374,Provider Group 383,CareFirst Group,Cardiology,OK,In Network,2024-03-16,,2026-02-27,555-481-2533,7145 Market Center Dr,Dallas,88697
+PRV100383,1143897502,870869327,Provider Group 384,Lakeside Medical,Emergency Medicine,TX,Pending Credentialing,2024-01-21,,2026-02-14,555-646-6784,950 Market Center Dr,Little Rock,79611
+PRV100384,1934372482,855353587,Provider Group 385,NorthStar Health,Endocrinology,NM,In Network,2024-03-07,,2026-01-30,555-840-9746,9150 Market Center Dr,Austin,81284
+PRV100385,1013936287,861669949,Provider Group 386,CareFirst Group,Emergency Medicine,OK,In Network,2023-04-07,,2026-03-03,555-258-3225,2521 Market Center Dr,Santa Fe,83558
+PRV100386,1174278532,739640845,Provider Group 387,Lakeside Medical,Emergency Medicine,NM,Terminated,2025-01-12,2026-06-27,2026-03-07,555-440-3246,6599 Market Center Dr,Houston,73484
+PRV100387,1229656029,702914517,Provider Group 388,CareFirst Group,Cardiology,AR,Terminated,2023-07-06,2025-06-04,2026-04-04,555-860-2255,210 Market Center Dr,Austin,83338
+PRV100388,1279297504,882127644,Provider Group 389,Summit Clinic,Endocrinology,TX,Pending Credentialing,2024-06-13,,2026-03-05,555-223-8744,1641 Market Center Dr,Houston,87237
+PRV100389,1131822217,757781681,Provider Group 390,NorthStar Health,Radiology,TX,Out of Network,2024-08-05,,2026-04-14,555-968-3037,9866 Market Center Dr,Dallas,76360
+PRV100390,1017961412,831253807,Provider Group 391,CareFirst Group,Cardiology,TX,In Network,2023-09-26,,2026-03-27,555-465-5528,8349 Market Center Dr,Austin,73566
+PRV100391,1677658672,881887305,Provider Group 392,NorthStar Health,Cardiology,TX,In Network,2023-04-12,,2026-01-08,555-620-9916,2302 Market Center Dr,Little Rock,76923
+PRV100392,1121832504,701094674,Provider Group 393,Unity Network,Emergency Medicine,AR,In Network,2023-08-20,,2026-02-10,555-522-1109,1395 Market Center Dr,Houston,75500
+PRV100393,1296535204,701085966,Provider Group 394,Lakeside Medical,Orthopedics,TX,In Network,2024-09-21,,2026-02-09,555-537-6007,8166 Market Center Dr,Houston,81702
+PRV100394,1927502362,731265148,Provider Group 395,CareFirst Group,Emergency Medicine,LA,In Network,2024-12-08,,2025-12-31,555-612-5610,9901 Market Center Dr,Baton Rouge,87273
+PRV100395,1694262434,710331583,Provider Group 396,CareFirst Group,Cardiology,OK,In Network,2024-12-31,,2026-01-18,555-937-8266,1769 Market Center Dr,Dallas,81928
+PRV100396,1581116608,863996169,Provider Group 397,Lakeside Medical,Orthopedics,TX,In Network,2023-06-26,,2026-03-21,555-401-4197,6672 Market Center Dr,Houston,72510
+PRV100397,1417035785,821185034,Provider Group 398,Summit Clinic,Orthopedics,TX,Out of Network,2024-04-18,,2026-02-05,555-733-4692,2907 Market Center Dr,Austin,76293
+PRV100398,1199775651,896009348,Provider Group 399,Summit Clinic,Orthopedics,LA,In Network,2023-04-28,,2026-01-15,555-542-2511,7468 Market Center Dr,Tulsa,83785
+PRV100399,1864314382,860296361,Provider Group 400,CareFirst Group,Radiology,LA,In Network,2024-07-08,,2026-01-30,555-403-7666,4240 Market Center Dr,Houston,76606
+PRV100400,1804124525,892637580,Provider Group 401,Summit Clinic,Endocrinology,TX,In Network,2023-11-21,,2026-01-28,555-873-8061,1340 Market Center Dr,Dallas,81727
+PRV100401,1025101324,747710563,Provider Group 402,Unity Network,Endocrinology,TX,In Network,2024-07-10,,2026-01-18,555-445-2229,3311 Market Center Dr,Dallas,83880
+PRV100402,1715407128,757559918,Provider Group 403,Lakeside Medical,Radiology,LA,Pending Credentialing,2024-06-18,,2026-01-10,555-327-4540,5431 Market Center Dr,Baton Rouge,76583
+PRV100403,1084388104,869881767,Provider Group 404,CareFirst Group,Cardiology,TX,In Network,2025-02-13,,2026-03-21,555-613-9035,8002 Market Center Dr,Dallas,82947
+PRV100404,,748976557,Provider Group 405,NorthStar Health,Endocrinology,AR,In Network,2024-01-17,,2026-03-27,555-918-1024,308 Market Center Dr,Baton Rouge,77961
+PRV100405,1825953844,711446387,Provider Group 406,Summit Clinic,Dermatology,TX,Out of Network,2023-09-24,,2026-02-21,555-765-3688,9580 Market Center Dr,Santa Fe,72700
+PRV100406,1131057751,833826024,Provider Group 407,CareFirst Group,Dermatology,TX,In Network,2024-02-15,,2026-03-05,555-358-5994,6530 Market Center Dr,Tulsa,77443
+PRV100407,1433835864,860192769,Provider Group 408,Lakeside Medical,Radiology,OK,In Network,2023-05-08,,2026-04-06,555-227-4006,8764 Market Center Dr,Houston,78820
+PRV100408,1123753803,893639242,Provider Group 409,NorthStar Health,Emergency Medicine,OK,In Network,2023-03-29,,2026-03-29,555-641-3448,9306 Market Center Dr,Baton Rouge,70047
+PRV100409,1567282216,885559085,Provider Group 410,Unity Network,Endocrinology,OK,In Network,2024-02-09,,2026-01-03,555-674-5139,1620 Market Center Dr,Santa Fe,87853
+PRV100410,1927562549,724046114,Provider Group 411,Lakeside Medical,Dermatology,TX,In Network,2024-10-05,,2026-04-10,555-838-2633,1027 Market Center Dr,Dallas,80557
+PRV100411,1080869551,854421679,Provider Group 412,Summit Clinic,Dermatology,AR,In Network,2024-02-20,,2026-01-07,555-245-5766,7788 Market Center Dr,Santa Fe,70726
+PRV100412,1397578193,869225580,Provider Group 413,NorthStar Health,Radiology,OK,In Network,2024-09-01,,2026-01-02,555-405-7359,1959 Market Center Dr,Santa Fe,87358
+PRV100413,1973120516,839624156,Provider Group 414,Unity Network,Orthopedics,TX,In Network,2023-05-19,,2026-02-11,555-274-6177,1564 Market Center Dr,Dallas,87102
+PRV100414,1300948691,863959939,Provider Group 415,NorthStar Health,Orthopedics,TX,In Network,2023-12-17,,2026-03-19,555-990-1837,4737 Market Center Dr,Dallas,70240
+PRV100415,1132216706,867596042,Provider Group 416,NorthStar Health,Radiology,TX,In Network,2024-04-23,,2026-01-08,555-441-8598,9141 Market Center Dr,Baton Rouge,73263
+PRV100416,1488584044,789310037,Provider Group 417,Unity Network,Primary Care,OK,Pending Credentialing,2023-09-29,,2026-01-30,555-626-2574,7975 Market Center Dr,Dallas,77275
+PRV100417,1508372582,708030259,Provider Group 418,Unity Network,Orthopedics,TX,In Network,2023-01-12,,2026-01-27,555-370-7882,5226 Market Center Dr,Little Rock,80144
+PRV100418,1662864211,791238871,Provider Group 419,NorthStar Health,Radiology,OK,In Network,2023-02-27,,2026-02-10,555-887-4244,2044 Market Center Dr,Dallas,84514
+PRV100419,1313737557,740356421,Provider Group 420,CareFirst Group,Endocrinology,TX,In Network,2024-12-24,,2026-04-13,555-578-8044,3429 Market Center Dr,Little Rock,78486
+DUP000,1542244668,886247246,Provider Group 272,Summit Clinic,Emergency Medicine,OK,Terminated,2024-09-06,2026-07-11,2026-03-22,555-495-4661,1026 Market Center Dr,Santa Fe,76383
+DUP001,1982738392,721348405,Provider Group 133,Lakeside Medical,Radiology,TX,Terminated,2023-04-12,2024-02-04,2026-03-01,555-283-3458,2157 Market Center Dr,Little Rock,72638
+DUP002,1230213990,776663964,Provider Group 308,NorthStar Health,Behavioral Health,NM,In Network,2023-02-10,,2026-04-01,555-634-6670,4258 Market Center Dr,Santa Fe,76224
+DUP003,1227238721,703567356,Provider Group 031,CareFirst Group,Behavioral Health,TX,In Network,2024-03-12,,2026-01-30,555-908-5399,7535 Market Center Dr,Austin,85192
+DUP004,1934372482,855353587,Provider Group 385,NorthStar Health,Endocrinology,NM,In Network,2024-03-07,,2026-01-30,555-840-9746,9150 Market Center Dr,Austin,81284
+DUP005,1520672401,797638683,Provider Group 279,Summit Clinic,Dermatology,AR,In Network,2024-07-28,,2026-01-31,555-591-1284,3376 Market Center Dr,Santa Fe,76711
+DUP006,1161018943,819918687,Provider Group 270,CareFirst Group,Dermatology,NM,In Network,2023-08-11,,2026-02-25,555-785-9218,1702 Market Center Dr,Santa Fe,88849
+DUP007,,754815290,Provider Group 057,CareFirst Group,Primary Care,NM,In Network,2023-06-22,,2026-03-21,555-548-2355,2271 Market Center Dr,Austin,74324
+DUP008,1629764300,883053382,Provider Group 081,Lakeside Medical,Orthopedics,LA,In Network,2023-12-07,,2026-02-05,555-620-6002,2463 Market Center Dr,Baton Rouge,71712
+DUP009,1704032059,826583525,Provider Group 208,NorthStar Health,Dermatology,OK,Out of Network,2024-06-20,,2026-02-02,555-620-1148,3826 Market Center Dr,Austin,72803
+DUP010,1777404837,705799900,Provider Group 379,NorthStar Health,Endocrinology,TX,In Network,2023-12-01,,2026-01-09,555-647-7385,7891 Market Center Dr,Houston,75991
+DUP011,1599382790,727304912,Provider Group 372,NorthStar Health,Radiology,OK,In Network,2024-10-27,,2026-03-20,555-633-1289,2155 Market Center Dr,Austin,72321
+DUP012,,777017898,Provider Group 164,CareFirst Group,Primary Care,TX,Out of Network,2024-06-24,,2026-02-22,555-937-6477,2277 Market Center Dr,Dallas,86037
+DUP013,,728604374,Provider Group 383,CareFirst Group,Cardiology,OK,In Network,2024-03-16,,2026-02-27,555-481-2533,7145 Market Center Dr,Dallas,88697

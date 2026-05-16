@@ -1,0 +1,6 @@
+rule_name,failed_records,severity,description
+Invalid or missing NPI,434,High,NPI must be exactly 10 digits.
+Invalid or placeholder TIN,12,High,TIN must be 9 digits and cannot be all zeros.
+Duplicate NPI/TIN combinations,22,Critical,Same billing identity appears on multiple provider rows.
+Stale roster records,132,Medium,Roster update is older than 90 days from reporting cutoff.
+Active provider with termination date,0,Medium,Active provider record has conflicting termination data.
